@@ -1,11 +1,11 @@
-# 1 The security operations center(SOC)
+# 1. The security operations center(SOC)
 * 定義 : **負責網路安全事件監控和意外反映的中央管制中心。**
 * 管轄範圍 : 
 ```JSON
 detecting、analyzing and reporting unauthorized or malicious network activity.
 ```
 
-# 2 Type of Security Operations Centers
+# 2. Type of Security Operations Centers
 ## 三個基本型態SOCs:
 1. Threat-centric SOCs : **proactively(積極主動的) hunts for malicious threats on network. <u>Focuses on addressing security across the entire attack continuum－before、durning and after an attack</u>**
     1. Before : 
@@ -15,3 +15,61 @@ detecting、analyzing and reporting unauthorized or malicious network activity.
     * 顧名思義 : 時常將現有網路狀態與標準系統構建的參考配置模板進行比較，**找出弱點並加強**!
 3. Operational-based SOCs : **<u>monitors the security posture of an organization's internal network</u>**
     * 顧名思義 : 監控組織內部網絡的安全狀況
+
+# 3. SOC Analyst Tools
+支撐SOC運作的基礎工具和系統提供以下功能
+* Network mapping
+* Network monitoring
+* Vulnerability detection
+* Penetration testing
+* Data collection
+* Threat and anomaly detection
+* Data aggregation and correlation
+----------------------------------------
+SOC工具集
+* **<u>Security Onion</u> : 由<u>Enterprise Log Search and Archive(ELSA)</u> and <u>Elastic Stack Components(ELK)</u>**
+* 提供以下功能:
+    * Log
+    * Full
+    * Network security monitoring
+    * Instrusion detection system(IDS) capabilities
+    * **<u>Snort</u>** : 
+    * **<u>Suricata</u>** : 
+    * **<u>Zeek(Bro)</u>** : Provides three network security capabilities : 
+        * **<u>Traffic logging</u>** : 
+        * **<u>Automated analysis</u>**:
+        * **<u>File extraction</u>**:
+
+```JSON
+【Snort】:【Rules-Driven】
+network intrusion detection system(NIDS) and network intrusion prevention system(NIPS) that performs 【real-time】 
+threat detection and generates alerts when threats are detected. NIPS inline mode is not supported within Security Onion.
+
+【Suricata】:【Script-Driven】
+NIDS/NIPS threat detection engine for analyzing traffic and generating alerts. Also, NIPS is not supported within Security Onion.
+
+【Zeek(Bro)】
+A 【Protocol Parsing】engine.
+```
+* **<u>Wazuh (OSSEC)</u>** : **<u>【Host-based主機型】intrusion detection system(HIDS)</u>**，取代OSSEC，is uesed to monitor and defend Security Onion.
+* **<u>Netsniff-ng</u>** : 
+* **<u>Sysmon</u>** : 
+* **<u>Syslog-ng</u>** :  
+* **<u>Network analyst tools</u>**
+    * **<u>Wireshark</u>** :
+    * **<u>Sguil</u>** :
+    * **<u>Squert</u>** :
+    * **<u>NetworkMiner</u>** :
+    * **<u>CyberChef</u>** :
+    * **<u>CapMe</u>** : 
+* **<u></u>**
+* **<u></u>**
+
+
+
+
+
+
+
+
+
