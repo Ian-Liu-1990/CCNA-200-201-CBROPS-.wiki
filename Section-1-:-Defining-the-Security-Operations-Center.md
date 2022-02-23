@@ -52,7 +52,7 @@ NIDS/NIPS threat detection engine for analyzing traffic and generating alerts. A
 A 【Protocol Parsing】engine.
 ```
 * **<u>Wazuh (OSSEC)</u>** : **<u>【Host-based主機型】intrusion detection system(HIDS)</u>**，取代OSSEC，is uesed to monitor and defend Security Onion.
-* **<u>Netsniff-ng</u>** : 
+* **<u>Netsniff-ng</u>** : 透過**<u>SPAN、TAP port或packet broker</u>**網路流量捕捉 
 * **<u>Sysmon</u>** : 
 * **<u>Syslog-ng</u>** :  
 * **<u>Network analyst tools</u>**
