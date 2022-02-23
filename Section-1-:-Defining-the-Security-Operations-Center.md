@@ -7,6 +7,6 @@ detecting、analyzing and reporting unauthorized or malicious network activity.
 
 # 2 Type of Security Operations Centers
 * 三個基本型態SOCs:
-```js
-1. Threat-centric SOCs
+```HTML
+Threat-centric SOCs
 ```
