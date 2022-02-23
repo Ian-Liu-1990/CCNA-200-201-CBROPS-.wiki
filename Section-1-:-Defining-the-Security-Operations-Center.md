@@ -7,6 +7,6 @@ detecting、analyzing and reporting unauthorized or malicious network activity.
 
 # 2 Type of Security Operations Centers
 * 三個基本型態SOCs:
-    1. Threat-centric SOCs : **proactively(積極主動的)** hunts for malicious threats on network. Focuses on **addressing security across the entire attack continuum－before、durning and after an attack **
+    1. Threat-centric SOCs : **proactively(積極主動的) hunts for malicious threats on network. Focuses on addressing security across the entire attack continuum－before、durning and after an attack **
     2. Compliance-based SOCs
     3. Operational-based SOCs
