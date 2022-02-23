@@ -1,0 +1,2 @@
+# 1 The security operations center(SOC)
+* 定義 : 負責網路安全事件監控和意外反映的中央管制中心。
