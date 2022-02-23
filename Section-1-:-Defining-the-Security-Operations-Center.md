@@ -36,9 +36,9 @@ SOC工具集
     * **<u>Snort</u>** : 
     * **<u>Suricata</u>** : 
     * **<u>Zeek(Bro)</u>** : Provides three network security capabilities : 
-        * **<u>Traffic logging</u>** : 
-        * **<u>Automated analysis</u>**:
-        * **<u>File extraction</u>**:
+        * **<u>Traffic logging</u>** : Traffic 捕捉透過流量側錄工具[SPAN( Switched Port Analyzer)](https://medium.com/blacksecurity/cisco-%E6%B5%81%E9%87%8F%E5%81%B4%E9%8C%84%E5%8A%9F%E8%83%BD-span-mirror-port-17f380e404ac)和[TAP](https://www.hantac.com.tw/news-detail/tap-vs-span.htm)Port
+        * **<u>Automated analysis</u>**: Traffic分析使用Bro腳本。
+        * **<u>File extraction</u>**: 擷取和重組多樣化檔案類型。
 
 ```JSON
 【Snort】:【Rules-Driven】
