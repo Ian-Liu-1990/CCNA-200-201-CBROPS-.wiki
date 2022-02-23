@@ -9,5 +9,4 @@ detecting、analyzing and reporting unauthorized or malicious network activity.
 * 三個基本型態SOCs:
 ```js
 1. Threat-centric SOCs
-
 ```
